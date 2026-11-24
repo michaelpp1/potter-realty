@@ -32,6 +32,106 @@ export const categoryColors: Record<BlogCategory, string> = {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'best-time-of-year-to-sell-a-home-in-northern-colorado-timing',
+    title: "Best Time of Year to Sell a Home in Northern Colorado: Timing Your Sale for Maximum Value",
+    date: 'November 24, 2026',
+    isoDate: '2026-11-24',
+    category: 'Seller Tips',
+    excerpt: "Spring and early summer consistently deliver the strongest results for home sellers in Northern Colorado, but strategic preparation and local market knowledge can help you maximize your sale price in any season.",
+    readTime: '8 min read',
+    content: [
+      {
+        type: 'paragraph',
+        text: "If you own a home in Fort Collins, Loveland, Windsor, Timnath, Berthoud, or anywhere else in Northern Colorado and you are thinking about selling, one of the first questions you probably have is simple: when should I list? Timing matters. It affects how many buyers see your home, how competitive offers get, and ultimately how much money you walk away with at the closing table. I have helped sellers across Larimer County and Weld County navigate this exact decision, and the patterns here are remarkably consistent year after year.",
+      },
+      {
+        type: 'h2',
+        text: "When Is the Best Time to Sell a House in Northern Colorado?",
+      },
+      {
+        type: 'paragraph',
+        text: "The strongest selling season in Northern Colorado runs from late March through mid-June. This window aligns with warmer weather, longer days, and a surge of buyer activity that builds through spring. Families want to close before the next school year starts, and relocation buyers from states like California, Texas, and the Pacific Northwest tend to ramp up their searches once the new year begins, with many arriving in person during spring and early summer to tour homes and explore communities.",
+      },
+      {
+        type: 'paragraph',
+        text: "Homes listed in April and May in the Fort Collins and Loveland markets typically see more showings, more competing offers, and shorter days on market compared to any other time of year. That does not mean summer, fall, or winter are bad times to sell. It means spring gives you the widest pool of motivated buyers, and that competition tends to push sale prices higher.",
+      },
+      {
+        type: 'h2',
+        text: "How Does Seasonality Affect Home Sales in Fort Collins and Loveland?",
+      },
+      {
+        type: 'paragraph',
+        text: "Northern Colorado has distinct seasons, and each one shapes the real estate market differently. In spring, curb appeal is at its peak. Gardens start blooming, the foothills turn green, and buyers can easily picture themselves walking their dog along the trails at Devil’s Backbone or spending summer weekends at Horsetooth Reservoir. The emotional pull of this region is powerful when the weather cooperates, and that works heavily in a seller’s favor.",
+      },
+      {
+        type: 'paragraph',
+        text: "Summer remains strong through July, though buyer urgency often starts to taper in August. Fall brings a quieter but serious buyer pool. The people shopping for homes in September and October in Windsor, Timnath, or Berthoud are typically motivated. They need to move. You may get fewer showings, but the showings you do get tend to convert into offers. Winter is the slowest season, but Northern Colorado’s market never truly stops. Relocation buyers on corporate timelines, retirees wanting to settle before spring, and remote workers with flexible schedules all keep the market moving from November through February.",
+      },
+      {
+        type: 'h2',
+        text: "What Should Sellers Do Before Listing a Home in Northern Colorado?",
+      },
+      {
+        type: 'paragraph',
+        text: "Timing your listing is only half the equation. Preparation is the other half, and it often makes a bigger difference than the exact week you go live on the MLS. If you want to list in April, your preparation should start in January or February. Here is what I recommend to every seller I work with across Larimer and Weld counties.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "Get a pre-listing home inspection so you can address issues before buyers discover them and use them as negotiation leverage.",
+          "Declutter aggressively and depersonalize every room. Buyers need to envision their life in the space, not yours.",
+          "Handle deferred maintenance now: patch drywall, fix leaky faucets, replace worn weatherstripping, and touch up interior paint.",
+          "Invest in professional photography and, if possible, drone footage that showcases mountain views, acreage, or proximity to open space.",
+          "Price strategically from day one. Overpricing and then reducing later signals desperation. A well-priced home in Fort Collins or Loveland will generate urgency and competing offers.",
+          "Boost curb appeal with fresh mulch, trimmed landscaping, a clean driveway, and a welcoming front entry. First impressions drive emotional decisions.",
+        ],
+      },
+      {
+        type: 'h2',
+        text: "Does It Matter What Type of Property You Are Selling?",
+      },
+      {
+        type: 'paragraph',
+        text: "Absolutely. The ideal listing window can shift depending on what you are selling. If you have a property west of Loveland or Fort Collins with acreage, a barn, a shop, or space for horses and chickens, spring and summer are especially important. Buyers drawn to the homestead lifestyle want to see that land in its best light. They want to walk the property in good weather and imagine their greenhouse, garden, and animals on that acreage.",
+      },
+      {
+        type: 'paragraph',
+        text: "For homes in walkable neighborhoods close to downtown Fort Collins or downtown Loveland, near coffee shops, breweries, farmers markets, and yoga studios, the season matters slightly less because the lifestyle appeal is year-round. That said, spring still brings the highest volume of buyers and the strongest pricing power regardless of property type.",
+      },
+      {
+        type: 'h2',
+        text: "Can You Sell a Home in Northern Colorado During Winter?",
+      },
+      {
+        type: 'paragraph',
+        text: "You can, and sellers who need to move in winter should not feel like they are at a major disadvantage. Inventory drops significantly during the colder months, which means your home faces less competition. A well-prepared, well-priced listing in Greeley, Severance, Wellington, or Johnstown during December or January can still attract strong offers because serious buyers have fewer options to choose from. The key is making the home feel warm and inviting during showings and ensuring professional photos capture both the interior and the surrounding landscape in the best possible light.",
+      },
+      {
+        type: 'h2',
+        text: "How Do Relocation Buyers Affect Timing in Northern Colorado?",
+      },
+      {
+        type: 'paragraph',
+        text: "Northern Colorado attracts a steady stream of relocation buyers throughout the year, and this is worth understanding as a seller. Many of these buyers are coming from higher cost-of-living areas and find the pricing here attractive by comparison. They are often pre-approved, motivated, and ready to move quickly once they find the right property. Relocation activity tends to peak from March through August, which further reinforces the spring-to-summer sweet spot for listing. These buyers appreciate that Denver International Airport is roughly an hour away, making it easy to stay connected to family and business back home. They also value the outdoor lifestyle and community feel that towns like Fort Collins, Loveland, and Timnath offer.",
+      },
+      {
+        type: 'paragraph',
+        text: "If you are considering selling your home in Northern Colorado, I would love to help you build a strategy around timing, preparation, and pricing. My name is Michael Potter, and I am a REALTOR with LPT Realty and a lifelong Northern Colorado resident. I grew up in Loveland, I know these communities inside and out, and I work with sellers across the region to help them get the best possible outcome. You can get a home value estimate and learn more about working together at potterealty.com/sell.",
+      },
+      {
+        type: 'faq',
+        faqs: [
+          { question: "What month is best to list a home for sale in Fort Collins or Loveland?", answer: "April and May are consistently the strongest months to list a home in Fort Collins, Loveland, and surrounding Northern Colorado communities. Buyer activity peaks during this window, days on market tend to be shortest, and competition among buyers often drives sale prices above list price." },
+          { question: "How long does it take to sell a house in Northern Colorado?", answer: "In a typical spring market, well-priced homes in Fort Collins, Loveland, Windsor, and Timnath often go under contract within one to three weeks. During slower months like November through February, homes may take longer, but reduced inventory helps offset the lower buyer volume." },
+          { question: "Should I sell my Northern Colorado home in winter or wait until spring?", answer: "If you have flexibility, waiting until late March or April gives you access to the largest buyer pool. However, listing in winter has advantages including significantly less competition from other sellers. A properly priced and prepared winter listing can still sell quickly and at a strong price." },
+          { question: "How do I prepare my home to sell in Northern Colorado?", answer: "Start by getting a pre-listing inspection, addressing deferred maintenance, and decluttering every room. Invest in professional photography and price the home strategically from day one. Curb appeal matters enormously in this market, especially for properties with mountain views or acreage." },
+          { question: "Do out-of-state buyers affect the Northern Colorado housing market?", answer: "Yes. Northern Colorado attracts a significant number of relocation buyers from states like California, Texas, and the Pacific Northwest. These buyers are often pre-approved and ready to act quickly, and their activity peaks from spring through late summer, making that window especially favorable for sellers." },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'best-neighborhoods-in-loveland-colorado-for-families-retiree',
     title: "Best Neighborhoods in Loveland, Colorado for Families, Retirees, and First-Time Buyers",
     date: 'November 16, 2026',
