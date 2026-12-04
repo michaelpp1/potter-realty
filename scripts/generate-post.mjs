@@ -143,7 +143,15 @@ async function fetchPageText(url, maxChars = 4000) {
     const client = url.startsWith('https') ? https : http
     const req = client.get(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; PotterRealtyBot/1.0)' }, timeout: 8000 }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
-        fetchPageText(res.headers.location, maxChars).then(resolve)
+        // Resolve relative redirects (e.g. "/news/") against the original URL
+        let redirectUrl = res.headers.location
+        if (redirectUrl.startsWith('/')) {
+          try {
+            const base = new URL(url)
+            redirectUrl = `${base.protocol}//${base.host}${redirectUrl}`
+          } catch { resolve(''); return }
+        }
+        fetchPageText(redirectUrl, maxChars).then(resolve)
         return
       }
       let data = ''
