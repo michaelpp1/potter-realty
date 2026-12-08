@@ -32,6 +32,99 @@ export const categoryColors: Record<BlogCategory, string> = {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'outdoor-lifestyle-in-northern-colorado-hiking-biking-skiing-',
+    title: "Outdoor Lifestyle in Northern Colorado: Hiking, Biking, Skiing, and Recreation Near Fort Collins",
+    date: 'December 8, 2026',
+    isoDate: '2026-12-08',
+    category: 'Relocation',
+    excerpt: "Northern Colorado offers world-class hiking, biking, skiing access, and year-round outdoor recreation that makes Fort Collins, Loveland, and surrounding communities some of the most desirable places to live in the American West.",
+    readTime: '8 min read',
+    content: [
+      {
+        type: 'paragraph',
+        text: "If you are considering a move to Northern Colorado, chances are the outdoor lifestyle is a big part of what is drawing you here. I get it. I grew up in Loveland, and after traveling abroad for a couple of months in 2019, I came home early because I genuinely missed this place. The Front Range has a way of getting into your bones. Whether you are picturing yourself hiking a trail with your dog before breakfast, paddleboarding on a reservoir after work, or making day trips to ski resorts on powder days, Northern Colorado delivers on all of it. This is not marketing language. It is just life here.",
+      },
+      {
+        type: 'h2',
+        text: "What Hiking Trails Are Near Fort Collins and Loveland?",
+      },
+      {
+        type: 'paragraph',
+        text: "Northern Colorado sits right where the Great Plains meet the Rocky Mountain foothills, and that geography creates an incredible variety of terrain. In Fort Collins, Horsetooth Mountain Open Space and Lory State Park offer miles of trails ranging from easy lakeside walks to strenuous ridge climbs with panoramic views of the city and reservoirs below. I hike these areas regularly and never get tired of them. In Loveland, Devil’s Backbone Open Space is one of the most iconic trail systems on the Front Range, with dramatic hogback rock formations and views stretching from Longs Peak to Pikes Peak on a clear day. Berthoud and Johnstown residents have quick access to trails along the Big Thompson River corridor, while Wellington hikers can be on the Poudre River Trail within minutes.",
+      },
+      {
+        type: 'paragraph',
+        text: "And then there is Rocky Mountain National Park, which is roughly an hour from Fort Collins or Loveland. I grew up camping and hiking there with my family, watching elk bugle along Trail Ridge Road in the fall. It is one of the most visited national parks in the country, and it is essentially in our backyard. The gateway town of Estes Park is worth the trip on its own for the Stanley Hotel, Lake Estes, and the charming downtown shopping district.",
+      },
+      {
+        type: 'h2',
+        text: "Is Northern Colorado Good for Mountain Biking and Road Cycling?",
+      },
+      {
+        type: 'paragraph',
+        text: "Fort Collins consistently ranks among the most bike-friendly cities in the United States, and for good reason. The city has an extensive network of multi-use trails, protected bike lanes, and paved paths that connect neighborhoods to downtown, the university, and surrounding open spaces. The Poudre River Trail runs for miles through the heart of Fort Collins and is used daily by cyclists, runners, and families. For mountain biking, areas like Blue Sky Trail north of Horsetooth Reservoir offer singletrack through foothill terrain, and Bobcat Ridge Natural Area west of Loveland provides more rugged options. Road cyclists regularly ride west toward Rist Canyon, Stove Prairie, and up the Poudre Canyon, where the scenery rivals anything you would find in cycling magazines. Windsor and Timnath have also invested in trail connectivity, making it easy to ride between communities without dealing with heavy traffic.",
+      },
+      {
+        type: 'h2',
+        text: "How Far Is Fort Collins from Colorado Ski Resorts?",
+      },
+      {
+        type: 'paragraph',
+        text: "This is one of the most common questions I hear from people relocating to Northern Colorado, and the answer tends to surprise them. Major ski resorts like Arapahoe Basin, Loveland Ski Area (not to be confused with the city of Loveland), Breckenridge, Keystone, and Vail are roughly 1.5 to 2.5 hours from Fort Collins or Loveland. That makes day trips completely doable. Many residents here ski or snowboard regularly throughout the winter without needing a mountain town address or a second mortgage on a ski condo. Weekend trips are even easier, with plenty of lodging options in Summit County and the Vail Valley. Coming from states like California, Texas, or the Pacific Northwest, many of my clients are thrilled to discover that ski access is far more convenient and affordable than they assumed.",
+      },
+      {
+        type: 'h2',
+        text: "What Water Recreation Is Available in Northern Colorado?",
+      },
+      {
+        type: 'paragraph',
+        text: "Summers in Northern Colorado revolve around the reservoirs. Horsetooth Reservoir, just west of Fort Collins, is the crown jewel. It stretches for miles along the foothills and is perfect for paddleboarding, kayaking, swimming, and boating. I spend a huge portion of my summers out there. Carter Lake, between Loveland and Berthoud, is another favorite with slightly fewer crowds and stunning mountain views. Boyd Lake in Loveland is a state park with a swim beach, boat ramps, and picnic areas that families love. Beyond the reservoirs, the Cache la Poudre River is Colorado’s only nationally designated Wild and Scenic River, and it runs right through Fort Collins. White water rafting on the Poudre is a bucket-list experience that you can enjoy on a weekday afternoon if you live here.",
+      },
+      {
+        type: 'h2',
+        text: "What Makes the Outdoor Lifestyle in Northern Colorado Different from Other Parts of the State?",
+      },
+      {
+        type: 'paragraph',
+        text: "What sets Northern Colorado apart is accessibility. You do not have to be an elite athlete or drive three hours to enjoy the outdoors. The trails, reservoirs, and open spaces are woven into daily life. You can hike before work, bike to a brewery for lunch, and paddleboard after dinner, all without leaving the Fort Collins or Loveland area. The communities here, including Windsor, Timnath, Berthoud, Severance, Johnstown, and Wellington, are designed with outdoor access in mind. Many neighborhoods connect directly to trail systems. And the culture supports it. Farmers markets, local coffee shops, yoga studios, and outdoor gear stores are everywhere. It is a community that values being active without being pretentious about it.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "Horsetooth Mountain Open Space: over 29 miles of trails with reservoir overlooks, just minutes from downtown Fort Collins",
+          "Devil’s Backbone Open Space in Loveland: dramatic rock formations, moderate trails, and panoramic Front Range views",
+          "Lory State Park: quieter foothill trails west of Fort Collins with backcountry camping options",
+          "Poudre Canyon: a corridor of campgrounds, fishing access, and trailheads stretching from Fort Collins into the high country",
+          "Rocky Mountain National Park: approximately one hour from Loveland or Fort Collins, with hundreds of miles of trails and Trail Ridge Road at over 12,000 feet",
+          "Cache la Poudre River: white water rafting, fly fishing, and riverside hiking through a Wild and Scenic corridor",
+          "Boyd Lake State Park in Loveland: swim beach, boating, and family-friendly picnic areas",
+        ],
+      },
+      {
+        type: 'h2',
+        text: "Living the Outdoor Life in Northern Colorado Year-Round",
+      },
+      {
+        type: 'paragraph',
+        text: "One thing that surprises many newcomers is how much sunshine Northern Colorado gets. The Front Range averages roughly 300 days of sunshine per year, which means even winter days are often bright and mild enough for a hike or trail run. Snow comes and goes quickly at this elevation, so you are rarely stuck indoors for long. Fall brings golden aspens in the canyons and elk viewing in Estes Park. Spring means wildflowers on the hogbacks and high water on the Poudre. Summer is the peak season for everything from festivals and farmers markets in Old Town Fort Collins to camping up the Poudre Canyon. There truly is no off-season here.",
+      },
+      {
+        type: 'paragraph',
+        text: "Whether you are drawn to a walkable neighborhood in Fort Collins where you can bike to coffee shops and breweries, a home in Loveland close to Devil’s Backbone and Carter Lake, or a property west of town with acreage for horses and a garden, Northern Colorado has a lifestyle that matches. If you are relocating from out of state and want someone who actually lives this lifestyle and knows these communities inside and out, I would love to help. My name is Michael Potter, and I am a relocation specialist with LPT Realty based right here in Northern Colorado. I have helped buyers from across the country find the right home and community along the Front Range. You can download my free Relocation Guide at potterealty.com/relocation#guide or reach out directly. No pressure, just real local insight from someone who grew up here and chose to stay.",
+      },
+      {
+        type: 'faq',
+        faqs: [
+          { question: "How close is Fort Collins to ski resorts in Colorado?", answer: "Fort Collins is approximately 1.5 to 2.5 hours from major ski resorts including Arapahoe Basin, Breckenridge, Keystone, and Vail. Loveland Ski Area, located on the I-70 corridor, is one of the closest options. Day trips are common and practical for Northern Colorado residents throughout the ski season." },
+          { question: "What are the best hiking trails near Fort Collins and Loveland?", answer: "Fort Collins offers Horsetooth Mountain Open Space and Lory State Park with extensive trail networks in the foothills. Loveland is home to Devil’s Backbone Open Space, one of the most scenic trail systems on the Front Range. Rocky Mountain National Park is about an hour away and provides hundreds of miles of additional hiking options." },
+          { question: "Is Fort Collins a good place to live for outdoor recreation?", answer: "Fort Collins is widely regarded as one of the best cities in the country for outdoor recreation. Residents have immediate access to hiking, biking, paddleboarding, fishing, and camping, with the Poudre River and multiple reservoirs within or adjacent to city limits. The city also has a strong cycling infrastructure and consistently ranks among the most bike-friendly communities in the U.S." },
+          { question: "How far is Denver International Airport from Northern Colorado?", answer: "Denver International Airport is approximately one hour south of Fort Collins and Loveland. This makes Northern Colorado convenient for frequent travelers or families with visitors flying in from out of state. The drive is straightforward along Interstate 25." },
+          { question: "What lakes and reservoirs are near Fort Collins and Loveland for water activities?", answer: "Horsetooth Reservoir is the most popular, located just west of Fort Collins and offering paddleboarding, kayaking, swimming, and boating. Carter Lake sits between Loveland and Berthoud with similar recreation in a quieter setting. Boyd Lake State Park in Loveland features a swim beach and boat ramps and is a favorite for families." },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'best-time-of-year-to-sell-a-home-in-northern-colorado-timing',
     title: "Best Time of Year to Sell a Home in Northern Colorado: Timing Your Sale for Maximum Value",
     date: 'November 24, 2026',
