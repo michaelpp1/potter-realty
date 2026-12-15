@@ -32,6 +32,110 @@ export const categoryColors: Record<BlogCategory, string> = {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'moving-to-windsor-or-timnath-colorado-what-makes-these-fast-',
+    title: "Moving to Windsor or Timnath, Colorado: What Makes These Fast-Growing Towns So Popular",
+    date: 'December 15, 2026',
+    isoDate: '2026-12-15',
+    category: 'Relocation',
+    excerpt: "Windsor and Timnath are two of Northern Colorado’s fastest-growing towns, attracting families and relocators with new construction, top-rated schools, outdoor access, and a small-town feel just minutes from Fort Collins and Loveland.",
+    readTime: '9 min read',
+    content: [
+      {
+        type: 'paragraph',
+        text: "If you have been researching a move to Northern Colorado, you have probably come across Windsor and Timnath. These two towns sit just east of Fort Collins and northeast of Loveland, and they have experienced explosive growth over the past decade. But unlike some boom towns that grow too fast and lose their identity, Windsor and Timnath have managed to hold onto something that matters to the people moving here: a genuine sense of community wrapped around excellent schools, wide-open landscapes, and easy access to everything the Front Range has to offer.",
+      },
+      {
+        type: 'paragraph',
+        text: "I am Michael Potter, a Northern Colorado relocation specialist and REALTOR with LPT Realty. I grew up in Loveland starting at age two, graduated from Thompson Valley High School, and bought my first home in downtown Loveland in 2017. I have watched Windsor and Timnath evolve firsthand, and I work with out-of-state buyers relocating here every month. Here is what you need to know about these two towns and why so many people are choosing them over larger cities.",
+      },
+      {
+        type: 'h2',
+        text: "Why Are So Many People Moving to Windsor and Timnath?",
+      },
+      {
+        type: 'paragraph',
+        text: "The short answer is that Windsor and Timnath offer a rare combination: brand-new homes and modern amenities in a setting that still feels like a small Colorado town. Windsor straddles the Larimer County and Weld County line, and Timnath sits just east of Interstate 25 in Larimer County. Both towns benefit from proximity to Fort Collins and Loveland without the density or traffic of a larger city. For people relocating from California, Texas, the Pacific Northwest, or other higher cost-of-living areas, these towns deliver the lifestyle change they are looking for. You get mountain views from your backyard, trails minutes from your front door, and neighbors who actually wave when you drive by.",
+      },
+      {
+        type: 'paragraph',
+        text: "New construction has been a major driver. Master-planned communities in both towns offer everything from low-maintenance patio homes for empty nesters to larger lots with room for a shop, garden, or small hobby farm. If you have dreamed about keeping chickens, growing food in a greenhouse, or finally having space for horses, properties on acreage west of Windsor or in rural Timnath can make that happen. On the flip side, downtown Windsor has invested heavily in walkability, with restaurants, breweries, coffee shops, a town green, and seasonal events that give it a true Main Street feel.",
+      },
+      {
+        type: 'h2',
+        text: "What Are the Schools Like in Windsor and Timnath?",
+      },
+      {
+        type: 'paragraph',
+        text: "Schools are one of the top reasons families choose Windsor and Timnath over other Northern Colorado communities. Windsor is served by the Thompson School District and the Weld RE-4 School District, while Timnath falls within the Poudre School District, which also serves Fort Collins. All three districts are well-regarded, and several individual schools in both towns consistently earn high marks from parents and state assessments alike. Whether you have school-age kids, teenagers, or grandchildren who visit regularly, the quality of education in these communities is a genuine draw.",
+      },
+      {
+        type: 'h2',
+        text: "Is Windsor or Timnath More Affordable Than Fort Collins?",
+      },
+      {
+        type: 'paragraph',
+        text: "This is one of the most common questions I hear from relocating buyers. Generally speaking, Windsor and Timnath can offer more home for your money compared to central Fort Collins, especially when it comes to lot size and new construction. You will find a wider selection of newer-built homes with modern floor plans, energy-efficient features, and larger garages or outbuildings. That said, pricing varies significantly depending on the neighborhood, lot size, and whether you are looking at a production build or a custom home on acreage. For buyers coming from coastal markets or major metros, most are pleasantly surprised by what their budget can get them here.",
+      },
+      {
+        type: 'h2',
+        text: "What Is There to Do Outdoors Near Windsor and Timnath?",
+      },
+      {
+        type: 'paragraph',
+        text: "Living in Windsor or Timnath puts you within easy reach of some of the best outdoor recreation in Colorado. The Poudre River Trail runs nearby and connects to a broader trail network that stretches through Fort Collins and beyond. Horsetooth Reservoir, Carter Lake, and Boyd Lake are all within a short drive, perfect for paddleboarding, kayaking, and swimming in the summer. I personally spend as many summer weekends as I can at Horsetooth and Carter Lake with my dog. For hiking, Devil’s Backbone, Lory State Park, and the trails above Horsetooth are world-class and less than 30 minutes away.",
+      },
+      {
+        type: 'paragraph',
+        text: "Rocky Mountain National Park is roughly an hour from Windsor or Timnath, and it has been a huge part of my life since childhood. Camping, hiking, and watching elk bugle along Trail Ridge Road in the fall never gets old. Estes Park, the charming gateway town to the park, is a favorite day trip with the Stanley Hotel, Lake Estes, and a walkable downtown full of shops and restaurants. And if skiing is on your mind, resorts like Breckenridge, Keystone, Vail, and Arapahoe Basin are about 1.5 to 2.5 hours away, making day trips and weekend getaways very doable.",
+      },
+      {
+        type: 'h2',
+        text: "What Is the Community Feel Like in Windsor and Timnath?",
+      },
+      {
+        type: 'paragraph',
+        text: "This is where these towns really shine. Windsor has a well-established downtown with local restaurants, a growing brewery scene, farmers markets, and community events throughout the year. The Windsor Harvest Festival is a beloved fall tradition, and the town green hosts concerts and gatherings all summer long. Timnath, while smaller, has seen thoughtful commercial development that includes local dining, coffee shops, and neighborhood gathering spots. Both towns attract people who want to be part of something, not just live somewhere.",
+      },
+      {
+        type: 'paragraph',
+        text: "For couples or families who want the best of both worlds, the location is ideal. You can walk to yoga, grab coffee at a local roaster, browse a Saturday farmers market, and still be home on your five-acre property by noon. Fort Collins and Loveland are each about 15 to 20 minutes away, which means you have access to a broader dining, arts, and entertainment scene whenever you want it. Denver International Airport is roughly an hour south, making travel back to visit family or for work straightforward.",
+      },
+      {
+        type: 'h2',
+        text: "Key Reasons Relocators Choose Windsor and Timnath",
+      },
+      {
+        type: 'ul',
+        items: [
+          "New construction options ranging from low-maintenance patio homes to custom builds on acreage with room for a homestead lifestyle",
+          "Access to three strong school districts: Poudre School District, Thompson School District, and Weld RE-4",
+          "A walkable downtown core in Windsor with locally owned restaurants, breweries, and seasonal community events",
+          "15 to 20 minutes from Fort Collins and Loveland, with Denver International Airport about an hour south on I-25",
+          "Mountain views, open space, and proximity to Horsetooth Reservoir, Rocky Mountain National Park, and the Poudre River corridor",
+          "A quieter pace of life with genuine community connection, attracting people from higher cost-of-living states looking for a lifestyle reset",
+        ],
+      },
+      {
+        type: 'h2',
+        text: "Ready to Explore Windsor, Timnath, or Anywhere in Northern Colorado?",
+      },
+      {
+        type: 'paragraph',
+        text: "If you are considering a move to Windsor, Timnath, or anywhere else in Northern Colorado, I would love to help you figure out which town and neighborhood fits your life. I specialize in working with out-of-state buyers who are relocating here, and I know these communities inside and out. Whether you want a walkable neighborhood close to downtown or a quiet property on acreage with mountain views, I can walk you through the options and help you make a confident decision. Download my free Relocation Guide at potterealty.com/relocation#guide to get started, or reach out directly. No pressure, just real answers from someone who has lived this area his whole life.",
+      },
+      {
+        type: 'faq',
+        faqs: [
+          { question: "Is Windsor or Timnath better for families with kids?", answer: "Both towns are excellent for families. Windsor offers a more established downtown with community events and parks, while Timnath provides access to the highly regarded Poudre School District. The best choice depends on which school district aligns with your preferences and whether you prioritize a walkable town center or newer master-planned neighborhoods." },
+          { question: "How far are Windsor and Timnath from the mountains and ski resorts?", answer: "The foothills west of Fort Collins are about 20 to 30 minutes from either town, with trailheads at Horsetooth, Lory State Park, and Devil’s Backbone. Rocky Mountain National Park is roughly an hour away. Ski resorts like Breckenridge, Keystone, Vail, and Arapahoe Basin are approximately 1.5 to 2.5 hours by car, making day trips and weekend ski getaways very realistic." },
+          { question: "Can I find acreage or hobby farm properties in Windsor or Timnath?", answer: "Yes. Both towns and the surrounding rural areas in Larimer and Weld counties have properties on acreage suitable for horses, chickens, goats, greenhouses, gardens, and outbuildings. Availability fluctuates with the market, so working with a local agent who knows these communities is important for finding the right fit." },
+          { question: "How far is Denver International Airport from Windsor and Timnath?", answer: "Denver International Airport is approximately one hour south of Windsor and Timnath via Interstate 25 and E-470. This makes it very convenient for frequent travelers or for family and friends flying in to visit." },
+          { question: "Are Windsor and Timnath in Larimer County or Weld County?", answer: "Timnath is located in Larimer County. Windsor straddles the Larimer County and Weld County line, so which county your property falls in depends on the specific neighborhood. This distinction can affect property taxes and school district assignment, which is something a knowledgeable local agent can help you navigate." },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'outdoor-lifestyle-in-northern-colorado-hiking-biking-skiing-',
     title: "Outdoor Lifestyle in Northern Colorado: Hiking, Biking, Skiing, and Recreation Near Fort Collins",
     date: 'December 8, 2026',
