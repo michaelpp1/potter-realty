@@ -32,6 +32,121 @@ export const categoryColors: Record<BlogCategory, string> = {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'fort-collins-vs-loveland-vs-windsor-vs-timnath-which-norther',
+    title: "Fort Collins vs Loveland vs Windsor vs Timnath: Which Northern Colorado City Is Right for Your Family?",
+    date: 'December 21, 2026',
+    isoDate: '2026-12-21',
+    category: 'Relocation',
+    excerpt: "Comparing Fort Collins, Loveland, Windsor, and Timnath to help you decide which Northern Colorado community fits your lifestyle, budget, and relocation goals.",
+    readTime: '9 min read',
+    content: [
+      {
+        type: 'paragraph',
+        text: "If you are relocating to Northern Colorado, you have probably narrowed your search to a handful of cities along the Front Range. Fort Collins, Loveland, Windsor, and Timnath come up again and again, and for good reason. Each one offers mountain views, strong community character, and easy access to outdoor recreation. But they are not interchangeable. The right fit depends on what your daily life actually looks like, whether that means walking to a yoga studio and a farmers market or stepping out the back door onto five acres with a barn and a greenhouse.",
+      },
+      {
+        type: 'paragraph',
+        text: "I am Michael Potter, a Northern Colorado relocation specialist and REALTOR with LPT Realty. I grew up in Loveland from the time I was two years old, graduated from Thompson Valley High School, and bought my first home in downtown Loveland in 2017. I have spent my entire career helping out-of-state buyers, mostly from California, Texas, and the Pacific Northwest, figure out which of these communities is the right match. Here is an honest comparison based on what I see my clients care about most.",
+      },
+      {
+        type: 'h2',
+        text: "What Is Fort Collins Known For and Who Does It Attract?",
+      },
+      {
+        type: 'paragraph',
+        text: "Fort Collins is the largest city in Larimer County and the cultural anchor of Northern Colorado. It is home to Colorado State University, a nationally recognized craft beer scene, and a historic Old Town district with locally owned restaurants, coffee shops, boutiques, and live music venues. If you want a walkable urban core with energy and variety, Fort Collins delivers more of that than any other city in the region.",
+      },
+      {
+        type: 'paragraph',
+        text: "The city also sits right at the mouth of the Poudre Canyon, which means trail access is exceptional. I spend my summers paddleboarding at Horsetooth Reservoir and hiking trails at Lory State Park and along the Poudre River. White water rafting on the Cache la Poudre is a ten-minute drive from midtown. For buyers who want an active outdoor lifestyle without sacrificing restaurants, festivals, and culture, Fort Collins is hard to beat.",
+      },
+      {
+        type: 'paragraph',
+        text: "The tradeoff is price. Fort Collins generally commands a premium over the other three cities, particularly in established neighborhoods close to Old Town or west of Taft Hill Road where properties back up to open space. Buyers coming from higher cost-of-living markets often find it very approachable, but it is worth knowing that you are paying for proximity to amenities and trail systems.",
+      },
+      {
+        type: 'h2',
+        text: "Is Loveland a Good Place to Live for Families and Retirees?",
+      },
+      {
+        type: 'paragraph',
+        text: "Loveland is where I grew up and where I bought my first home, so I will admit some bias. But the bias is earned. Loveland offers a slower, more grounded pace of life than Fort Collins while still providing excellent access to restaurants, breweries, art galleries, and outdoor recreation. The city sits at the crossroads of Highway 34 and I-25, which makes it one of the most conveniently located communities in Northern Colorado.",
+      },
+      {
+        type: 'paragraph',
+        text: "Highway 34 runs west straight into the Big Thompson Canyon and up to Estes Park, the gateway to Rocky Mountain National Park. That proximity is a lifestyle feature, not just a weekend trip. I grew up camping and hiking in RMNP with my family, watching elk bugle along Trail Ridge Road, and exploring Estes Park from the Stanley Hotel to Lake Estes. Living in Loveland means that world is about 45 minutes from your front door.",
+      },
+      {
+        type: 'paragraph',
+        text: "Loveland also tends to offer more home for the dollar compared to Fort Collins. You will find a wider selection of properties on acreage west of town, which appeals to buyers who want a homestead lifestyle with space for horses, chickens, a large garden, or a detached shop. Downtown Loveland has been growing steadily with new restaurants and taprooms, and the community has a genuine small-town warmth that relocating families notice immediately.",
+      },
+      {
+        type: 'h2',
+        text: "What Makes Windsor and Timnath Different from Fort Collins and Loveland?",
+      },
+      {
+        type: 'paragraph',
+        text: "Windsor and Timnath sit east of Fort Collins and Loveland, straddling the Larimer County and Weld County line. These two communities have experienced significant growth over the past decade and attract buyers looking for newer construction, master-planned neighborhoods, and highly rated schools. If you have school-age children or grandchildren who visit frequently, the Thompson and Windsor school districts are a major draw.",
+      },
+      {
+        type: 'paragraph',
+        text: "Windsor has a charming downtown with a main street feel, a growing restaurant scene, and excellent access to Boyd Lake State Park. Timnath is smaller and more residential, with newer developments that often include community trails, parks, and modern amenities. Both cities offer a suburban feel with easy access to I-25, making commutes to Fort Collins, Loveland, or even south toward Denver very manageable.",
+      },
+      {
+        type: 'paragraph',
+        text: "The tradeoff is that Windsor and Timnath do not have the same walkable urban energy as Fort Collins or the same mountain-canyon proximity as Loveland. You are a bit farther from the foothills. But for buyers who prioritize newer homes, strong neighborhood communities, and excellent schools, these two cities consistently rise to the top of the list.",
+      },
+      {
+        type: 'h2',
+        text: "How Do You Decide Which Northern Colorado City Fits Your Lifestyle?",
+      },
+      {
+        type: 'paragraph',
+        text: "I walk through this decision with relocating buyers every week. The answer almost always comes down to five factors: daily lifestyle preferences, proximity to mountains and trails, home style and lot size, school priorities, and budget. Here is a quick framework to help you sort it out.",
+      },
+      {
+        type: 'ul',
+        items: [
+          "If you want walkable access to coffee shops, breweries, yoga studios, farmers markets, and festivals, Fort Collins Old Town or downtown Loveland will feel like home.",
+          "If you want acreage west of town for a homestead with horses, a barn, a garden, and elbow room, Loveland and west Fort Collins offer the best selection of rural and semi-rural properties.",
+          "If you want newer construction with modern floor plans, community parks, and top-rated schools for children or visiting grandchildren, Windsor and Timnath are strong choices.",
+          "If proximity to Rocky Mountain National Park and Estes Park matters to your weekly routine, Loveland gives you the most direct canyon access via Highway 34.",
+          "If you want the broadest selection of restaurants, nightlife, and cultural events, Fort Collins has the deepest bench in the region.",
+        ],
+      },
+      {
+        type: 'h2',
+        text: "How Far Is Northern Colorado from Denver International Airport and the Ski Resorts?",
+      },
+      {
+        type: 'paragraph',
+        text: "This is one of the most common questions I get from out-of-state buyers. Denver International Airport is roughly one hour south of Fort Collins and Loveland, making it very convenient for travel, especially if you have family flying in to visit. Windsor and Timnath are slightly closer to DIA due to their proximity to I-25.",
+      },
+      {
+        type: 'paragraph',
+        text: "As for skiing, Northern Colorado is not as far from the mountains as people assume. Ski resorts like Arapahoe Basin, Keystone, Breckenridge, and Vail are approximately 1.5 to 2.5 hours by car, which makes day trips and weekend getaways entirely doable throughout the winter season. Many of my clients are pleasantly surprised by how accessible the ski corridor is from this part of the state.",
+      },
+      {
+        type: 'h2',
+        text: "Ready to Explore Northern Colorado in Person?",
+      },
+      {
+        type: 'paragraph',
+        text: "Choosing between Fort Collins, Loveland, Windsor, and Timnath is a personal decision, and the best way to feel the difference is to spend time in each community. I help relocating buyers do exactly that, with curated area tours, neighborhood insights, and honest guidance based on decades of living here. If you are starting to plan your move to Northern Colorado, grab my free Relocation Guide at potterealty.com/relocation#guide. It covers everything from cost of living to lifestyle details so you can make a confident, informed decision before you ever book a flight.",
+      },
+      {
+        type: 'faq',
+        faqs: [
+          { question: "Which is more affordable, Fort Collins or Loveland?", answer: "Loveland generally offers lower home prices than Fort Collins, particularly for properties with larger lots or acreage on the west side of town. Buyers relocating from higher cost-of-living states often find both cities more affordable than expected, but Loveland tends to deliver more square footage and land for the same budget." },
+          { question: "Are Windsor and Timnath good for families with school-age children?", answer: "Yes. Windsor and Timnath are served by the Thompson and Windsor school districts, both of which are highly regarded. Many of the newer master-planned communities in these cities were designed with families in mind, featuring neighborhood parks, community trails, and proximity to quality schools." },
+          { question: "How far is Fort Collins from the ski resorts?", answer: "Major ski resorts like Arapahoe Basin, Keystone, Breckenridge, and Vail are approximately 1.5 to 2.5 hours from Fort Collins by car. This makes day trips and weekend ski getaways very manageable throughout the winter season." },
+          { question: "What is the best Northern Colorado city for outdoor recreation?", answer: "All four cities offer strong outdoor access, but Fort Collins and Loveland stand out. Fort Collins is closest to the Poudre Canyon, Horsetooth Reservoir, and Lory State Park. Loveland provides the most direct route to Rocky Mountain National Park and Estes Park via the Big Thompson Canyon. Windsor and Timnath offer excellent lake access at Boyd Lake and well-maintained trail systems within their communities." },
+          { question: "Is Northern Colorado a good place to relocate from out of state?", answer: "Northern Colorado is one of the most popular relocation destinations in the Mountain West. It combines mountain scenery, four-season outdoor recreation, a strong sense of community, and a cost of living that is often lower than comparable areas in California, the Pacific Northwest, or major Texas metros. Denver International Airport is roughly one hour away, making national and international travel very convenient." },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'moving-to-windsor-or-timnath-colorado-what-makes-these-fast-',
     title: "Moving to Windsor or Timnath, Colorado: What Makes These Fast-Growing Towns So Popular",
     date: 'December 15, 2026',
